@@ -1,0 +1,7 @@
+# ollama.yaml
+base_url: "http://172.24.102.9:11434/v1"
+api_key: ""
+model: "gpt-oss"
+temperature: 0.7
+max_tokens: 100
+stream: false
